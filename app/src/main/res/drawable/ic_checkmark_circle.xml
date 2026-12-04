@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="240dp"
+    android:height="240dp"
+    android:viewportWidth="240"
+    android:viewportHeight="240">
+    <!-- Bright Green Circle Button -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M120,12A108,108 0 1,1 120,228A108,108 0 1,1 120,12Z" />
+    <path
+        android:fillColor="#43A047"
+        android:pathData="M120,24A96,96 0 1,1 120,216A96,96 0 1,1 120,24Z" />
+    <!-- Thick White Checkmark -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="22"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M72,124 L106,158 L170,86" />
+</vector>
